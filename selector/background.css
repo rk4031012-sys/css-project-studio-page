@@ -1,0 +1,8 @@
+div{
+    background-color: rgb(181, 111, 26);
+    height: 600px;
+    width: 600px;
+    background-image:url("OIP.jpg");
+    background-size: cover;
+
+}

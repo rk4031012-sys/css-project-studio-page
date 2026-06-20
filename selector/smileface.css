@@ -1,0 +1,37 @@
+#outer{
+    height: 600px;
+    width: 600px;
+    background-color: yellow;
+    border-radius: 50%;
+}
+.mouth{
+    height: 200px;
+    width: 400px;
+    background-color: rgb(222, 39, 39);
+    border-radius: 0 0 200px 200px;
+    position:absolute;
+    top: 350px;
+    left: 100px;
+    bottom: 10px;
+    transition: all 0.5s ease-in-out;
+}
+.left-eye, .right-eye{
+    height: 100px;
+    width: 100px;
+    background-color: black;
+    transition: all 0.5s ease-in-out;
+    border-radius: 50%;
+    position:absolute;
+}
+.left-eye{
+    top: 100px;
+    left: 100px;
+}
+.right-eye{
+    top: 100px;
+    left: 350px;
+}
+.mouth,.left-eye, .right-eye ,#outer :hover{
+    box-shadow: 0px 8px 16px rgb(32, 218, 72);
+    
+}

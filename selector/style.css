@@ -1,0 +1,70 @@
+*{
+    font-family: "courier new", courier, monospace;
+
+}
+h3{
+    color:purple;
+}
+h1{
+    color: #b92b27;
+}
+#login{
+    background-color:white;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#signup{
+    background-color: #b92b27;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.upvote{
+    background-color: #ffa511;
+    color: white;
+    
+}
+
+.post a{
+    color: teal;
+    text-decoration: none;  
+    background-color: #b92b27;
+}
+p+h3{
+    text-decoration: teal double underline;
+}
+.upvote + button{
+    background-color: rgb(199, 196, 200);
+    color: rgb(14, 13, 12);
+}
+div>input{
+    color: red;
+    background-color: grey;
+}
+input[type="text"]{
+    color: red;
+    background-color: grey;
+}
+button:hover{
+    background-color: black;
+}
+button:active{
+    background-color: hotpink;
+}
+input[type="radio"]:checked+label{
+    color: blue;
+    font :bold;
+
+}
+p::first-line{
+    color: #b92b27;
+}
+p::selection{
+    background-color: #ffa511;
+    color: aquamarine;
+}

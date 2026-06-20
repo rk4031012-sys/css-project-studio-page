@@ -1,0 +1,43 @@
+.container{
+    height: 400px;
+    width: 200;
+    background-color: blueviolet;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr ;
+    grid-template-columns: repeat(2,1fr);
+    grid-gap: 2opx;
+}
+.item{
+    height: 50px;
+    width: 50px;
+    background-color: greenyellow;
+    border: 2px solid black;
+    
+}
+h1{
+    height: 50px;
+    width: 50px;
+    background-color: pink;
+    animation-name:griding;
+    animation-duration: 1s;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0;
+    animation-iteration-count: 4;
+    animation-direction: normal;
+
+
+}
+@keyframes griding{
+    from{
+        font-size:20px;
+        
+
+    }
+    to{
+        font-size: 40px;
+        
+    }
+}
+@media(width:400px){
+    h1{background-color: red;}
+}
